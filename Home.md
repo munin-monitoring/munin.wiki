@@ -1,3 +1,3 @@
-Welcome to the munin-svn2git-test-3 wiki!
+Welcome to the munin wiki!
 
 Information about the [[branches]].
