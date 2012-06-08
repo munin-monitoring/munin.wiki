@@ -1,6 +1,6 @@
 The following branches has specific roles and merge strategies.
 
-## develop
+## devel
 
 This is the branch where the main development takes place.  When you create a topic branch, you can branch and rebase against this before you merge.
 
