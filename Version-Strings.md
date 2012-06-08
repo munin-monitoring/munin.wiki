@@ -1,4 +1,6 @@
-The version strings have changed a little to cope with the multiple branching that git enables.
+Version strings are what's watermarked in the lower PNG part, or in every page footer.
+
+Their layout has changed a little to cope with the multiple branching that git nicely enables.
 
 # Released versions 
 
