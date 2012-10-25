@@ -5,7 +5,7 @@ The munin git repository is currently organised in 2 main repositories :
 
 There are also some well known repositories:
  
- * [The Debian Packaging](http://anonscm.debian.org/gitweb/?p=collab-maint/munin.git) 
+ * [Debian](http://anonscm.debian.org/gitweb/?p=collab-maint/munin.git) 
    This is a fork, dedicated to the debian packaging of munin. 
  * [Fedora & EPEL](http://pkgs.fedoraproject.org/cgit/munin.git/) 
    This is a standalone repo, dedicated to the Fedora & EPEL packaging of munin.
