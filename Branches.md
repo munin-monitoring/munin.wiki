@@ -1,35 +1,61 @@
-The following branches has specific roles and merge strategies.
+The munin git repository is organised in 2 main repositories : 
+
+ * munin-monitoring/munin
+ * steveschnepp/munin
+
+There are also some well known repositories:
+ 
+ * [The Debian Packaging](http://anonscm.debian.org/gitweb/?p=collab-maint/munin.git) 
+   This is a fork, dedicated to the debian packaging of munin. 
+ * [Fedora & EPEL](http://pkgs.fedoraproject.org/cgit/munin.git/) 
+   This is a standalone repo, dedicated to the Fedora & EPEL packaging of munin.
+
+# Main munin-monitoring/munin repository
+
+This is the official one. It contains only official branches, and is the one
+you should fork from.
+
+Note, once a commit is in this repo, it will not be removed. It might be
+reverted, but that will happen in a other commit. Rebases are strongly
+prohibited here.
+
+So, when you need to refer to a specific commit, be sure to both use the full
+SHA1, and use the one from this repository.
 
 ## devel
 
-This is the branch where the main development takes place.  When you create a topic branch, you can branch and rebase against this before you merge.
+This is the branch where the main development takes place. It contains every
+commit that will go in the next release.  When you want to patch something,
+make sure your pull request applies cleany to this one. The easiest way is to
+rebase against it just before you ask for a pull.
 
 ## master
 
-This is the branch containing releases.  When a release is ready, it is merged to "master", and a release is tagged here.   Merging is done with "git merge --no-ff"
+VThis is the branch containing releases. When a release is ready, it is merged
+to "master", and a release is tagged from here.  Merging is always done with
+"git merge --no-ff" to keep the full merge history. Usually merges only come
+from the "devel" branch.
 
 Helpful git options:
 
     git config branch.master.mergeoptions "--no-ff"
 
-## debian
+## Other branches
 
-This is the main debian packaging branch. New releases for "Debian unstable" is tagged here.
+Other branches, such a distro-specific or feature ones, will not be hosted here
+anymore.  This enables to have a very clean official repository for people to
+fork from.
 
-Helpful git buildpackage options:
+# Devel steveschnepp/munin repository
 
-(Place in .git/gbp.conf for your local repo or debian/gbp.conf for a branch)
+This is also an official repository, but it serves as a incubator for new
+features and deep bugfixes. 
 
+You should not fork from it : branches there are subject to deleting, rebasing
+and/or rewriting history.  The branches are organized usually into one per
+feature/fix. The devel one is the integration one, and contains commits that
+will soon hit the main repo "devel" branch.
 
-    [git-buildpackage]
-    git-upstream-branch = master
-    git-debian-branch   = debian
-    git-sign-tags       = True
-
-### Other packaging branches
-
-If we need to support a specific release, a branch with the same name as the release is created.  This will usually happen in the event of backports, or security releases.
-
-* A security release for "wheezy" should be in the branch "wheezy", with release tags on this branch.
-
-* A backport for "wheezy" should be in the branch "wheezy-backports", with release tags on this branch.
+This repository gets usually referenced when publishing a custom built patch,
+usually after some chat with the munin team, and before inclusion in the main
+repo.
