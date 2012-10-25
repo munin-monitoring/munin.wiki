@@ -7,7 +7,7 @@ There are also some well known repositories:
  
  * [Debian](http://anonscm.debian.org/gitweb/?p=collab-maint/munin.git) 
    This is a fork, dedicated to the debian packaging of munin. 
- * [Fedora & EPEL](http://pkgs.fedoraproject.org/cgit/munin.git/) 
+ * [Fedora/EPEL](http://pkgs.fedoraproject.org/cgit/munin.git/) 
    This is a standalone repo, dedicated to the Fedora & EPEL packaging of munin.
  * [Gentoo](https://github.com/gentoo/munin/)
    This is a fork, dedicated to the gentoo packaging of munin. 
