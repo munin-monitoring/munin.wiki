@@ -1,7 +1,7 @@
 The munin git repository is organised in 2 main repositories : 
 
- * munin-monitoring/munin
- * steveschnepp/munin
+ * [munin-monitoring/munin](https://github.com/munin-monitoring/munin/)
+ * [steveschnepp/munin](https://github.com/steveschnepp/munin/)
 
 There are also some well known repositories:
  
