@@ -19,8 +19,8 @@ Note, once a commit is in this repo, it will not be removed. It might be
 reverted, but that will happen in a other commit. Rebases are strongly
 prohibited here.
 
-So, when you need to refer to a specific commit, be sure to both use the full
-SHA1, and use the one from this repository.
+So, when you need to refer to a specific commit be sure to, use the full
+SHA1, and take the one from this repository.
 
 ## devel
 
