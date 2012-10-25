@@ -1,4 +1,4 @@
-The munin git repository is organised in 2 main repositories : 
+The munin git repository is currently organised in 2 main repositories : 
 
  * [munin-monitoring/munin](https://github.com/munin-monitoring/munin/)
  * [steveschnepp/munin](https://github.com/steveschnepp/munin/)
