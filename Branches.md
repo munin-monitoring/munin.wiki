@@ -31,7 +31,7 @@ rebase against it just before you ask for a pull.
 
 ## master
 
-VThis is the branch containing releases. When a release is ready, it is merged
+This is the branch containing releases. When a release is ready, it is merged
 to "master", and a release is tagged from here.  Merging is always done with
 "git merge --no-ff" to keep the full merge history. Usually merges only come
 from the "devel" branch.
