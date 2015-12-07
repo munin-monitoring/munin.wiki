@@ -1,3 +1,5 @@
 Welcome to the munin wiki!
 
-Information about the [[branches]].
+Here you find information about
+* [[branches]]
+* [[Version-Strings]]
