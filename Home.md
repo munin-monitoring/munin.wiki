@@ -1,4 +1,5 @@
-Welcome to the munin wiki!
+# Wiki #
+![Munin-Logo](http://munin-monitoring.org/site/munin.png)
 
 [[Introduction of the Munin team]] (developers and supporters)
 
