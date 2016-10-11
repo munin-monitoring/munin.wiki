@@ -1,3 +1,13 @@
+# Introduction #
+
+## Some Background ##
+
+Article ["A successful Git branching model"](http://nvie.com/posts/a-successful-git-branching-model/) was the base for choosing the current branch model, for "master" and "devel".
+
+Also worth reading are ["GitHub Flow"] (http://scottchacon.com/2011/08/31/github-flow.html) and ["GitLab Flow"] (https://about.gitlab.com/2014/09/29/gitlab-flow/) - some of the shortcomings of "git flow" are discussed there.
+
+## Our Repositories and Branches ##
+
 The munin git repository is currently organised in 2 main repositories : 
 
  * [munin-monitoring/munin](https://github.com/munin-monitoring/munin/)
@@ -18,7 +28,7 @@ This is the official one. It contains only official branches, and is the one
 you should fork from.
 
 Note, once a commit is in this repo, it will not be removed. It might be
-reverted, but that will happen in a other commit. Rebases are strongly
+reverted, but that will happen in an other commit. Rebases are strongly
 prohibited here.
 
 So, when you need to refer to a specific commit be sure to, use the full
