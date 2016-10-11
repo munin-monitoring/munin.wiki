@@ -3,6 +3,10 @@
 
 [[Introduction of the Munin team]] (developers and supporters)
 
+[Planet Munin] (http://planet.munin-monitoring.org) aggregates blog posts and other munin-related information avaiable via RSS.
+
+IRC-Meetings are usually held on Tuesday evenings (starting at 19:30 UTC). Thanks to [MeetBot] (http://wiki.debian.org/MeetBot) [minutes of the meetings] (http://meetbot.debian.net/munin/) are written automatically :-)
+
 ## Documentation ##
 
 Here you find information about
