@@ -51,7 +51,7 @@ Other things worth tackling are probably splitting the plugin packages further u
 
 Looking for a tool that draws hard disks [S.M.A.R.T.] (http://en.wikipedia.org/wiki/S.M.A.R.T.) state and attribute values over time and on enterprise scale level? I had this demand in August 2005 and came in [first contact to Munin] (https://sourceforge.net/mailarchive/message.php?msg_id=4318405). The article I wrote in that year about smartmontools and it's integration in Munin is still [online (German language)] (http://www.linux-magazin.de/Ausgaben/2005/10/Na-wie-geht-s-uns-denn-heute).
 
-In 2007 I got a request of Open-Source-Press to write a book about Munin. With Michael Renner was found a second author and we published our [Munin Book] (http://www.opensourcepress.de/de/produkte/Munin/128/978-3-937514-48-2)  in April 2008 in Munich, Germany. Together with some other active members from the munin-users mailing list, we then spun off the [German speakers mailing list] (https://lists.sourceforge.net/lists/listinfo/munin-users-de).
+In 2007 I got a request of Open-Source-Press to write a book about Munin. With Michael Renner was found a second author and we published our [Munin Book] (http://d-nb.info/984120319) in April 2008 in Munich, Germany. Together with some other active members from the munin-users mailing list, we then spun off the [German speakers mailing list] (https://lists.sourceforge.net/lists/listinfo/munin-users-de).
 
 So my focus is mainly on improving the docs and building a nice site for the community ~
 
