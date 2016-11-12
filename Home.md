@@ -7,7 +7,7 @@
 
 IRC-Meetings are usually held on Tuesday evenings (starting at 19:30 UTC). Thanks to [MeetBot] (http://wiki.debian.org/MeetBot) [minutes of the meetings] (http://meetbot.debian.net/munin/) are written automatically :-)
 
-If you want to wear T-Shirts with Munin-Logo: We placed [vector graphics in the contrib repo] (https://github.com/munin-monitoring/contrib/tree/master/images/t-shirts) for your self service print. The lazy ones can also order T-Shirts from [a Spreadshirt Shop] (http://munin.spreadshirt.de/).
+If you want to wear t-shirts with Munin logo: We placed [vector graphics in the contrib repo] (https://github.com/munin-monitoring/contrib/tree/master/images/t-shirts) for your self service print. The lazy ones can also order t-shirts from [a spreadshirt shop] (http://munin.spreadshirt.de/).
 
 ## Documentation ##
 
