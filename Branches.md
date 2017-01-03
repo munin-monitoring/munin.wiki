@@ -28,25 +28,22 @@ This is the official one. It contains only official branches, and is the one
 you should fork from.
 
 Note, once a commit is in this repo, it will not be removed. It might be
-reverted, but that will happen in an other commit. Rebases are strongly
+reverted, but that will happen in another commit. Rebases are strongly
 prohibited here.
 
-So, when you need to refer to a specific commit be sure to, use the full
+So, when you need to refer to a specific commit be sure to use the full
 SHA1, and take the one from this repository.
-
-## devel
-
-This is the branch where the main development takes place. It contains every
-commit that will go in the next release.  When you want to patch something,
-make sure your pull request applies cleany to this one. The easiest way is to
-rebase against it just before you ask for a pull.
 
 ## master
 
-This is the branch containing releases. When a release is ready, it is merged
-to "master", and a release is tagged from here.  Merging is always done with
-"git merge --no-ff" to keep the full merge history. Usually merges only come
-from the "devel" branch.
+This is the branch where the main development takes place. It contains every
+commit that will go in the next experimental/beta release.  When you want to patch something,
+make sure your pull request applies cleanly to this one. The easiest way is to
+rebase against it just before you ask for a pull.
+
+## stable-*
+
+These branches contain stable releases. When a new bugfix release of a stable branch is ready, it is tagged from here. Bug fixes frequently need to be applied to both master and a stable branch.
 
 Helpful git options:
 
@@ -63,10 +60,10 @@ fork from.
 This is also an official repository, but it serves as a incubator for new
 features and deep bugfixes. 
 
-You should not fork from it : branches there are subject to deleting, rebasing
+You should not fork from it: branches there are subject to deleting, rebasing
 and/or rewriting history.  The branches are organized usually into one per
-feature/fix. The devel one is the integration one, and contains commits that
-will soon hit the main repo "devel" branch.
+feature/fix. The master one is the integration one, and contains commits that
+will soon hit the main repo "master" branch.
 
 This repository gets usually referenced when publishing a custom built patch,
 usually after some chat with the munin team, and before inclusion in the main
