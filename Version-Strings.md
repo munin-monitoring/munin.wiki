@@ -6,7 +6,7 @@ Their layout has changed a little to cope with the multiple branching that git n
 
 ## Official Tarballs
 
-For our official tarballs, hosted at sourceforge, nothing has changed : it is
+For our official tarballs, hosted at https://github.com/munin-monitoring/munin/releases, nothing has changed : it is
 still the same plain revision number.
 
 Example : `2.0.1` 
