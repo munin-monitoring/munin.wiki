@@ -57,6 +57,11 @@ So my focus is mainly on improving the docs and building a nice site for the com
 
 Whilst studying Munin's features, configuration (and all the rest ;) for the book I read the wiki docs (and the source code also) and did clean up info / pages and clarify terms (in consultation with the Munin maintainers, at that time janl and bjorn). I am still active as wiki worker here. Current task is to split up docs in the part, that should be moved from wiki to [Munin Guide](https://munin.readthedocs.org/) and building a structure for the rest further on residing here.
 
+## [Lars Kruse](https://github.com/sumpfralle) (Developer) ##
+In 2016 I started to care for the contrib repository (i.e. contributed munin plugins).
+
+Since 2018 I also work on munin's code itself.
+
 ## Further portraits ##
 
 will follow..
