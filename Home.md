@@ -3,7 +3,9 @@
 
 * [Munin Homepage](http://munin-monitoring.org/)
 * [[Introduction of the Munin team]] (developers and supporters)
-* [Planet Munin](http://planet.munin-monitoring.org) aggregates blog posts and other munin-related information available via RSS.
+* [Planet Munin](http://planet.munin-monitoring.org) aggregates blog posts and other munin-related information available via RSS
+* [Plugin Gallery](http://gallery.munin-monitoring.org)
+* [Live Demo](http://demo.munin-monitoring.org)
 
 If you want to wear t-shirts with Munin logo: we placed [vector graphics in the contrib repository](https://github.com/munin-monitoring/contrib/tree/master/images/t-shirts).
 
