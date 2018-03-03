@@ -3,11 +3,11 @@
 
 [[Introduction of the Munin team]] (developers and supporters)
 
-[Planet Munin] (http://planet.munin-monitoring.org) aggregates blog posts and other munin-related information avaiable via RSS.
+[Planet Munin](http://planet.munin-monitoring.org) aggregates blog posts and other munin-related information available via RSS.
 
-IRC-Meetings are usually held on Tuesday evenings (starting at 19:30 UTC). Thanks to [MeetBot] (http://wiki.debian.org/MeetBot) [minutes of the meetings] (http://meetbot.debian.net/munin/) are written automatically :-)
+IRC-Meetings are usually held on Tuesday evenings (starting at 19:30 UTC). Thanks to [MeetBot](http://wiki.debian.org/MeetBot) the [minutes of the meetings](http://meetbot.debian.net/munin/) are written automatically :-)
 
-If you want to wear t-shirts with Munin logo: We placed [vector graphics in the contrib repo] (https://github.com/munin-monitoring/contrib/tree/master/images/t-shirts) for your self service print. The lazy ones can also order t-shirts from [a spreadshirt shop] (http://munin.spreadshirt.de/).
+If you want to wear t-shirts with Munin logo: we placed [vector graphics in the contrib repository](https://github.com/munin-monitoring/contrib/tree/master/images/t-shirts).
 
 ## Documentation ##
 
