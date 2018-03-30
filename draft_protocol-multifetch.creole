@@ -1,5 +1,7 @@
 = RFC multifetch protocol =
 
+//Content from Munin Trac Wiki. Was written by snide between 2010-06-16 and 2010-06-23.//
+
 This text follows RFC-like language. Refer to http://rfc.net/rfc2119.html.
 
 '''Design goals:'''
