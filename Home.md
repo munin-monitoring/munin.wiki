@@ -20,4 +20,8 @@ For users and contributors:
 * [Mailing List](https://lists.sourceforge.net/lists/listinfo/munin-users)
 * [​IRC channel](irc://irc.oftc.net/#munin): (`#munin` on OFTC)
 
-IRC-Meetings are usually held on Wednesday evening (starting at 19:30 UTC). Thanks to [MeetBot](http://wiki.debian.org/MeetBot) the [minutes of the meetings](http://meetbot.debian.net/munin/) are written automatically :-)
+IRC-Meetings are usually held on Wednesday evenings starting 
+* at 18:30 UTC during European summer (while CEST is applicable) 
+* at 19:30 UTC during the rest of the year 
+
+Thanks to [MeetBot](http://wiki.debian.org/MeetBot) the [minutes of the meetings](http://meetbot.debian.net/munin/) are written automatically :-)
