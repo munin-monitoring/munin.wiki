@@ -4,7 +4,7 @@
 
 Article ["A successful Git branching model"](http://nvie.com/posts/a-successful-git-branching-model/) was the base for choosing the current branch model, for "master" and "devel".
 
-Also worth reading are ["GitHub Flow"] (http://scottchacon.com/2011/08/31/github-flow.html) and ["GitLab Flow"](https://about.gitlab.com/2014/09/29/gitlab-flow/) - some of the shortcomings of "git flow" are discussed there.
+Also worth reading are ["GitHub Flow"](http://scottchacon.com/2011/08/31/github-flow.html) and ["GitLab Flow"](https://about.gitlab.com/2014/09/29/gitlab-flow/) - some of the shortcomings of "git flow" are discussed there.
 
 ## Our Repositories and Branches ##
 
